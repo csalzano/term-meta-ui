@@ -5,7 +5,7 @@ Tags: termmeta, term-meta, tags, wp_termmeta
 Requires at least: 4.6
 Tested up to: 6.7.1
 Requires PHP: 7.2
-Stable tag: 0.4.1
+Stable tag: 0.5.0
 License: GPLv2
 
 == Description ==
@@ -13,6 +13,9 @@ License: GPLv2
 Provides a user interface for reading and writing term meta data.
 
 == Changelog ==
+
+= 0.5.0 =
+- [Added] Adds a Delete link beside each term meta key and value
 
 = 0.4.1 =
 - [Changed] Changes tested up to version to 6.7.1

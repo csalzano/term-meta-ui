@@ -6,6 +6,7 @@ WordPress plugin. Provides a user interface for reading and writing term meta da
 
 - Uses the core term meta database table & `add_term_meta`,`delete_term_meta` API functions
 - Handles multi-valued meta fields
+- Deletes a term meta key and value from the term edit screen
 
 ## Screenshot
 
